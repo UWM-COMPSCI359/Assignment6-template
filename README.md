@@ -18,7 +18,7 @@ This assignment will only make use of visual checks to validate your solutions.
 
 ### Output
 
-There is a total of 3 scripts that can be executed (including the extra credit script).
+There is a total of 4 scripts that can be executed (including the extra credit script).
 
 This is the expected output when `assignment5_gouraud.py` is run:
 
